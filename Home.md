@@ -5,7 +5,7 @@ orchestrated with Bash scripts.
 
 ## Weekly Progress Notes
 - [[Week 1 Progress]]
-- Week 2 Progress (coming soon)
+- [[Week 2 Progress]]
 - Week 3 Progress (coming soon)
 
 ## Links
